@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from homework!")
+"""Классификация вин и отслеживание экспериментов в MLflow."""
