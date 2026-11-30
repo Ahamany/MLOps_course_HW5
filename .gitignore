@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+mlflow.db*
+mlartifacts/
+mlruns/
+lightning_logs/
